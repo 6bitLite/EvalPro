@@ -1,2 +1,0 @@
-# EvalPro
-Capstone Project
